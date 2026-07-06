@@ -1,0 +1,24 @@
+{
+  "originHash" : "1142b605fb82fca07e19e4901affc0bfe4419131d53fa8f318a9bec299124edc",
+  "pins" : [
+    {
+      "identity" : "ios-sdk-xcframeworks",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/unblu/ios-sdk-xcframeworks",
+      "state" : {
+        "revision" : "1733da620d4ff15f58ee1c80322852ac6ea35f9f",
+        "version" : "4.13.5"
+      }
+    },
+    {
+      "identity" : "webrtc-xcframework",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/livekit/webrtc-xcframework",
+      "state" : {
+        "revision" : "e43fe60fddd27e2d88ba0568ac2a2a15591b3063",
+        "version" : "125.6422.11"
+      }
+    }
+  ],
+  "version" : 3
+}

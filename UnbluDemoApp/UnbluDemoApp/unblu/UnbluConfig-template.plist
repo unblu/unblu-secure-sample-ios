@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<!-- Copy to "UnbluConfig.plist" (same folder, gitignored) and fill in your values.
+     Only UnbluServerUrl and UnbluApiKey are required. -->
+<dict>
+    <key>UnbluServerUrl</key>
+    <string>https://your-unblu-server.example.com</string>
+    <key>UnbluApiKey</key>
+    <string>YOUR-API-KEY</string>
+    <key>UnbluServerEntryPath</key>
+    <string>/unblu</string>
+    <!-- Certificate pinning: name of a bundled .cer file, without extension. Empty = disabled. -->
+    <key>PinnedServerCertificateName</key>
+    <string></string>
+    <!-- mTLS (demo/test only): bundled .p12 name without extension + password. Empty = disabled.
+         Production: deliver at least the password via MDM managed app configuration (same keys in the
+         com.apple.configuration.managed dictionary — it overrides this file); best is an
+         MDM-provisioned Keychain identity. Never ship a real password here. See README Step 2. -->
+    <key>MtlsPkcs12FileName</key>
+    <string></string>
+    <key>MtlsPkcs12Password</key>
+    <string></string>
+</dict>
+</plist>
